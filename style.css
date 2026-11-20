@@ -1,0 +1,70 @@
+body {
+    background-color: #f8f9fa;
+    font-family: Arial, sans-serif;
+}
+
+.navbar-brand {
+    letter-spacing: 0.5px;
+}
+
+.food-placeholder {
+    height: 200px;
+    background: #e9ecef;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #6c757d;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.food-image {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+footer {
+    margin-top: 60px;
+}
+
+/* Campus Canteen Footer */
+
+.canteen-footer {
+    background-color: #212529;
+    color: #ffffff;
+}
+
+.canteen-footer h4,
+.canteen-footer h5 {
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+.canteen-footer p {
+    color: #ced4da;
+    line-height: 1.8;
+}
+
+.canteen-footer a {
+    color: #ced4da;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.canteen-footer a:hover {
+    color: #0d6efd;
+    padding-left: 5px;
+}
